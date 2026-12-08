@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Alex
 
-<!--
-**a0wilson/a0wilson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior full-stack developer based in South Wales, with over 20 years' experience.
 
-Here are some ideas to get you started:
+## CheckPointSport
+I built [CheckPointSport](https://checkpointsport.app), a web app for managing
+badminton clubs, leagues and tournaments. It's used by my club and my league
+(16 clubs, roughly 600 users).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack:** React, GraphQL, .NET Core, Azure Functions, Cosmos DB
+
+## What I work with
+C#, .NET Core, React, Angular, TypeScript, SQL, Azure
+
+## Contact
+[LinkedIn](https://www.linkedin.com/in/alexander-wilson-38239927)
